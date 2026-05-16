@@ -1,0 +1,6 @@
+sqlalchemy
+fastapi
+uvicorn
+swagger-ui
+sqlite3
+pydantic
